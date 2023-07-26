@@ -1,0 +1,4 @@
+The Exam Quiz Program is an interactive knowledge assessment tool designed to help users evaluate their understanding of various topics through a quiz-based format. Developed by Samip Regmi as part of a final year project for class 12, this program offers an engaging and educational experience for users seeking to test their knowledge on different subjects.
+
+Overview:
+The Exam Quiz Program is a command-line application written in C programming language. It allows users to choose from a selection of quizzes and answer a set of multiple-choice questions. The program retrieves questions and answer choices from a text file and compares user input with the correct answers to generate a final score.
